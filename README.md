@@ -2,6 +2,8 @@
 
 Trust Center Lite is a mini security trust center like the ones companies publish for customers. It shows a security posture page and a security questionnaire, with each answer mapped to NIST 800-53 controls.
 
+![Trust Center Lite summary card showing GitHub Actions build, SBOM, cosign verification, and NIST 800-53 control mapping](docs/trust-center-overview.png)
+
 ![Home page](screenshots/home.png)
 ![Security posture page](screenshots/posture.png)
 ![Security questionnaire page](screenshots/questionnaire.png)
